@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FAQs | Rodell Translations</title>
+    <meta name="description" content="Frequently asked questions for Rodell Translations." />
+    <link rel="stylesheet" href="./assets/index-DdDWqNA9.css?v=3" />
+    <style>
+      body {
+        background: #0b1220;
+        color: rgba(255, 255, 255, 0.9);
+      }
+      .page {
+        max-width: 980px;
+        margin: 0 auto;
+        padding: 28px 16px 72px;
+      }
+      .top {
+        display: flex;
+        gap: 14px;
+        align-items: center;
+        justify-content: space-between;
+        margin-bottom: 18px;
+      }
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+      .brand img {
+        height: 64px;
+        width: auto;
+        display: block;
+      }
+      .nav {
+        display: flex;
+        gap: 12px 16px;
+        flex-wrap: wrap;
+        justify-content: flex-end;
+      }
+      a {
+        color: rgba(255, 214, 64, 0.95);
+        text-decoration: none;
+        border-bottom: 1px solid transparent;
+      }
+      a:hover {
+        border-bottom-color: rgba(255, 214, 64, 0.7);
+      }
+      h1 {
+        margin: 18px 0 8px;
+      }
+      .card {
+        background: rgba(255, 255, 255, 0.04);
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        border-radius: 14px;
+        padding: 16px;
+        margin: 12px 0;
+      }
+      .q {
+        font-weight: 700;
+        margin: 0 0 6px;
+      }
+      .a {
+        margin: 0;
+        opacity: 0.92;
+        line-height: 1.55;
+      }
+      .small {
+        margin-top: 24px;
+        font-size: 12px;
+        opacity: 0.8;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <header class="top">
+        <div class="brand">
+          <img src="./images/rodell_logo_gothic1_transparent_2x.png" alt="Rodell Translations" decoding="async" />
+        </div>
+        <nav class="nav" aria-label="Page navigation">
+          <a href="./">Home</a>
+          <a href="./faqs.html" aria-current="page">FAQs</a>
+          <a href="./privacy.html">Privacy Statement</a>
+          <a href="./terms.html">Terms &amp; Conditions</a>
+        </nav>
+      </header>
+
+      <h1>FAQs</h1>
+
+      <section class="card">
+        <p class="q">What languages do you work with?</p>
+        <p class="a">Portuguese ↔ English. If you have a specific request, share the document details and I’ll confirm scope and turnaround.</p>
+      </section>
+
+      <section class="card">
+        <p class="q">What services do you offer?</p>
+        <p class="a">Document translation, phone call interpretation, written correspondence support, and general translation services for personal and business needs.</p>
+      </section>
+
+      <section class="card">
+        <p class="q">How do I request a quote?</p>
+        <p class="a">
+          Send the text or a clear scan/photo and include the target language, intended use, and any deadline. Pricing is typically based on length, complexity, and urgency.
+        </p>
+      </section>
+
+      <section class="card">
+        <p class="q">Do you provide certified translations?</p>
+        <p class="a">If you need certified/notarized/legalised translation, tell me the receiving institution and country requirements so I can advise the correct process.</p>
+      </section>
+
+      <section class="card">
+        <p class="q">How do you handle confidentiality?</p>
+        <p class="a">Your documents are treated as confidential. If you require an NDA, you can provide one or request a simple mutual NDA.</p>
+      </section>
+
+      <p class="small">Last updated: <span id="updated"></span></p>
+    </main>
+
+    <script>
+      document.getElementById("updated").textContent = new Date().toISOString().slice(0, 10);
+    </script>
+  </body>
+</html>
+
